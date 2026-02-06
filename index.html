@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asti-gle Search: GSA Graduation Edition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap');
+        
+        body { 
+            font-family: 'Open Sans', Arial, sans-serif; 
+        }
+
+        /* Animasi tambahan untuk kartu ucapan */
+        @keyframes bounce-subtle {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+        .animate-subtle {
+            animation: bounce-subtle 2s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900 overflow-x-hidden min-h-screen flex flex-col">
+
+    <header class="flex justify-end p-4 text-sm items-center gap-4">
+        <a href="#" class="hover:underline">Gmail</a>
+        <a href="#" class="hover:underline">Gambar</a>
+        <div class="bg-pink-400 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold shadow-sm cursor-default">A</div>
+    </header>
+
+    <main class="flex-grow flex flex-col items-center mt-20 px-4">
+        
+        <div class="text-6xl md:text-8xl font-bold mb-8 tracking-tight cursor-default select-none">
+            <span class="text-blue-500">A</span><span class="text-red-500">s</span><span class="text-yellow-500">t</span><span class="text-blue-500">i</span><span class="text-green-500">g</span><span class="text-red-500 font-normal">le</span>
+        </div>
+
+        <div class="w-full max-w-xl group">
+            <div class="flex items-center border border-gray-200 rounded-full px-5 py-3 shadow-sm hover:shadow-md transition-shadow duration-200 focus-within:shadow-md outline-none bg-white">
+                <svg class="h-5 w-5 text-gray-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                </svg>
+                <input type="text" value="The Best Google Student Ambassador 2026" readonly class="flex-grow bg-transparent outline-none text-gray-700 cursor-default">
+                <div class="flex items-center gap-3">
+                    <svg class="h-5 w-5 text-blue-500 cursor-pointer" fill="currentColor" viewBox="0 0 24 24"><path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3z"/><path d="M17 11c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-3.08c3.39-.49 6-3.39 6-6.92h-2z"/></svg>
+                </div>
+            </div>
+        </div>
+
+        <div class="flex gap-3 mt-8">
+            <button onclick="launchConfetti()" class="bg-gray-50 border border-transparent hover:border-gray-300 hover:shadow-sm px-5 py-2 rounded text-sm text-gray-700 transition-all active:bg-gray-200">Penelusuran Asti</button>
+            <button onclick="luckyAlert()" class="bg-gray-50 border border-transparent hover:border-gray-300 hover:shadow-sm px-5 py-2 rounded text-sm text-gray-700 transition-all active:bg-gray-200">Saya Lagi Beruntung</button>
+        </div>
+
+        <div class="mt-16 max-w-2xl w-full text-left border-t border-gray-100 pt-8 mb-20">
+            <p class="text-gray-500 text-sm mb-4">Sekitar 1.000.000 hasil (0,01 detik)</p>
+            
+            <div class="mb-8">
+                <p class="text-green-800 text-sm mb-1 leading-none">https://www.asti-gsa-graduate.id › profile</p>
+                <h2 class="text-blue-800 text-xl hover:underline cursor-pointer font-medium">Asti: Duta Google yang Hobinya Ngelawak & Lulus GSA</h2>
+                <p class="text-gray-600 text-sm mt-1">Status terbaru: Resmi lulus GSA! Keahlian utama meliputi Cloud Computing, Public Speaking, dan membuat satu tim ketawa sampai lupa deadline.</p>
+            </div>
+
+            <div class="bg-pink-50 p-6 rounded-xl border-l-8 border-pink-400 shadow-sm animate-subtle">
+                <h3 class="font-bold text-pink-700 mb-2 text-lg">🎓 Happy Graduation, Asti!</h3>
+                <p class="text-gray-700 leading-relaxed italic text-sm md:text-base">
+                    "Congrats, Asti! Sertifikat GSA sudah di tangan, dunia tech sekarang resmi punya duta paling gokil. Perjuanganmu gokil beutt! Tetap jadi inspirasi yang dibalut humor receh ya. Sky is the limit, tapi jangan lupa napak bumi kalau lagi ngelawak! 😎😒😜"
+                </p>
+                <p class="mt-4 text-[11px] text-pink-500 font-bold tracking-widest uppercase">- Dikirim dengan penuh rasa bangga 😎 -</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-gray-100 text-sm text-gray-600 border-t mt-auto">
+        <div class="px-8 py-3 border-b border-gray-300">Indonesia</div>
+        <div class="px-8 py-3 flex flex-wrap gap-6 justify-center md:justify-start">
+            <a href="#" class="hover:underline">Tentang</a>
+            <a href="#" class="hover:underline">Iklan</a>
+            <a href="#" class="hover:underline">Bisnis</a>
+            <a href="#" class="hover:underline">Cara Kerja Penelusuran</a>
+        </div>
+    </footer>
+
+    <script>
+        // Jalankan confetti otomatis saat halaman terbuka
+        window.onload = () => {
+            setTimeout(launchConfetti, 500);
+        };
+
+        function launchConfetti() {
+            const end = Date.now() + (2 * 1000);
+            const colors = ['#4285F4', '#EA4335', '#FBBC05', '#34A853', '#FF69B4'];
+
+            (function frame() {
+                confetti({
+                    particleCount: 4,
+                    angle: 60,
+                    spread: 55,
+                    origin: { x: 0 },
+                    colors: colors
+                });
+                confetti({
+                    particleCount: 4,
+                    angle: 120,
+                    spread: 55,
+                    origin: { x: 1 },
+                    colors: colors
+                });
+
+                if (Date.now() < end) {
+                    requestAnimationFrame(frame);
+                }
+            }());
+        }
+
+        function luckyAlert() {
+            const jokes = [
+                "Ciee yang udah punya sertifikat GSA! 🥳",
+                "Asti lulus GSA, Google langsung syukuran potong tumpeng!",
+                "Sekarang udah GSA, besok jadi CEO Google ya? Amin!",
+                "Skill: GSA Graduate. Hobi: Ngelawak sampe lupa login.",
+                "Confirmed: Asti adalah GSA paling humble (kalau lagi tidur)."
+            ];
+            const randomJoke = jokes[Math.floor(Math.random() * jokes.length)];
+            alert(randomJoke);
+        }
+    </script>
+</body>
+</html>
